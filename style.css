@@ -1,0 +1,50 @@
+body {
+  font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
+  margin: 2em;
+  background-color: #fff5f7;
+}
+
+/* STYLE TEXT */
+h1 {
+  font-style: italic;
+  color: #d45d87;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 2em;
+  color: #80516b;
+}
+
+/* STYLE FLEX CONTAINER */
+.question {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2em;
+}
+
+/* STYLE FLEX ITEM */
+.answer-choice {margin: 10px;
+  padding: 10px;
+  background-color: white;
+  border: 2px solid #f2c6d8;
+  border-radius: 10px;
+}
+
+/* STYLE IMAGES */
+.answer-choice img {
+  height: 10em;
+  border-radius: 5px;
+}
+
+/* STYLE BUTTON */
+button {
+  margin-top: 5px;
+  padding: 10px 20px;
+  background-color: #d45d87;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
